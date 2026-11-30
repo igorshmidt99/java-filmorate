@@ -6,6 +6,8 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 
 @Data
 @Builder
@@ -17,6 +19,7 @@ public class User {
     private String name;
     private String email;
     private LocalDate birthday;
+    private List<Long> friends = new ArrayList<>();
 
     public void normalizeName() {
         if (name == null || name.isBlank()) {

@@ -25,9 +25,7 @@ public class FilmRepositoryImpl implements FilmRepository {
 
     @Override
     public Film getFilm(Long id) {
-        Film film = new Film();
-        film.setId(filmCounter.incrementAndGet());
-        return filmRepository.getOrDefault(id, film);
+        return filmRepository.get(id);
     }
 
     @Override
