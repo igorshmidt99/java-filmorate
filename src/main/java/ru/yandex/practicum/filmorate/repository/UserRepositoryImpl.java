@@ -25,9 +25,7 @@ public class UserRepositoryImpl implements UserRepository {
 
     @Override
     public User getUser(Long id) {
-        User user = new User();
-        user.setId(userCounter.incrementAndGet());
-        return userRepository.getOrDefault(id, user);
+        return userRepository.get(id);
     }
 
     @Override
